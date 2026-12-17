@@ -62,19 +62,67 @@ Regression model that estimates used car prices, with a **Flask** interface.
 
 ## 🛠️ Tech Stack
 
-**Languages:** `C` `C++` `Java` `Python` `SQL` `HTML` `CSS`
+**Languages**
+<br/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white" alt="CSS" />
 
-**GenAI:** `LLM` `RAG` `LangChain` `Transformer Architecture`
+**GenAI**
+<br/>
+<img src="https://img.shields.io/badge/LLM-8E75B2?style=flat" alt="LLM" />
+<img src="https://img.shields.io/badge/RAG-6E40C9?style=flat" alt="RAG" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Transformers" />
 
-**ML / DL:** `Scikit-learn` `TensorFlow` `PyTorch` `Keras` `CNN` `ANN` `Transfer Learning` `Fine-tuning` `NLP`
+**ML / DL**
+<br/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white" alt="Keras" />
+<img src="https://img.shields.io/badge/CNN-5C6BC0?style=flat" alt="CNN" />
+<img src="https://img.shields.io/badge/ANN-3949AB?style=flat" alt="ANN" />
+<img src="https://img.shields.io/badge/Transfer%20Learning-00897B?style=flat" alt="Transfer Learning" />
+<img src="https://img.shields.io/badge/Fine--tuning-00796B?style=flat" alt="Fine-tuning" />
+<img src="https://img.shields.io/badge/NLP-7B1FA2?style=flat" alt="NLP" />
 
-**Data:** `NumPy` `Pandas` `Matplotlib` `Seaborn` `Data Visualization` `Feature Engineering`
+**Data**
+<br/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat" alt="Seaborn" />
+<img src="https://img.shields.io/badge/Data%20Visualization-2E7D32?style=flat" alt="Data Visualization" />
+<img src="https://img.shields.io/badge/Feature%20Engineering-558B2F?style=flat" alt="Feature Engineering" />
 
-**Web & Deployment:** `Flask` `Docker` `Gunicorn` `Render` `Hugging Face Spaces`
+**Web & Deployment**
+<br/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Gunicorn-499848?style=flat&logo=gunicorn&logoColor=white" alt="Gunicorn" />
+<img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black" alt="Render" />
+<img src="https://img.shields.io/badge/Hugging%20Face%20Spaces-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face Spaces" />
 
-**Tools:** `Git` `GitHub` `VS Code` `Google Colab` `Jupyter` `MySQL`
+**Tools**
+<br/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat" alt="VS Code" />
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white" alt="Google Colab" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
 
-**Core CS:** `Data Structures & Algorithms` `OOP` `Operating Systems` `DBMS`
+**Core CS**
+<br/>
+<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-455A64?style=flat" alt="Data Structures &amp; Algorithms" />
+<img src="https://img.shields.io/badge/OOP-546E7A?style=flat" alt="OOP" />
+<img src="https://img.shields.io/badge/Operating%20Systems-37474F?style=flat" alt="Operating Systems" />
+<img src="https://img.shields.io/badge/DBMS-607D8B?style=flat" alt="DBMS" />
 
 ---
 
